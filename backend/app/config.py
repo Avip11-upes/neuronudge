@@ -26,9 +26,9 @@ class Settings(BaseSettings):
     # Database configuration (configurable for local and Droplet deployment)
     database_url: str = f"sqlite:///{DEFAULT_DB_FILE}"
 
-    # Gemma 4 LLM Service placeholders for Assessment/Reporting modules
-    gemma_model_name: str = "gemma-4"
-    gemma_api_base_url: str = "http://localhost:11434"
+    # Gemma 4 LLM Service configuration
+    gemma_model_name: str = "models/gemma-4-26b-a4b-it"
+    gemma_api_base_url: str = "https://generativelanguage.googleapis.com/v1beta"
     gemini_api_key: Optional[str] = None
 
     model_config = SettingsConfigDict(
